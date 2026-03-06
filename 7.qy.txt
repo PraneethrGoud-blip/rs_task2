@@ -1,0 +1,6 @@
+7. For example, change your myTotal line to this: 
+myTotal = 8 + 2 * 10
+
+Ans:
+yes,now the ans is 28 without ().
+and with () it was 100.

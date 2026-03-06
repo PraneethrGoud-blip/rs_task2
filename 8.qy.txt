@@ -1,0 +1,7 @@
+8. Likewise, if we had this:
+myTotal = 8 + 10 / 2
+But if we add round brackets:
+myTotal = (8 + 10) / 2
+
+Ans:similarly with () the ans is 9
+and without () it is 13

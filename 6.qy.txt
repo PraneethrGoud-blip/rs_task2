@@ -1,0 +1,5 @@
+6. You can tell Python what you mean with round brackets, parentheses. Add 
+two round brackets to your code: 
+myTotal = (8 + 2) * 10
+
+Ans:In Python, round brackets (parentheses) control the order of operations.
