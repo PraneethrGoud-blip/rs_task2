@@ -1,4 +1,6 @@
-s1 = "Quality"
-s2 = "Thought"
-result = s1 + " " + s2
+first = "Quality"
+middle="\t"
+last = "Thought"
+result = first+middle+last
+
 print(result)
